@@ -5,6 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>こんにちはみなさん</title>
   <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script type="module" src="plate.js"></script>
 </head>
 <body>
   <div class="rays" aria-hidden="true"></div>
@@ -16,6 +25,7 @@
     <img class="dog-avatar" src="dog.jpg" alt="笑顔のワンコの顔">
     <h1><span class="sparkle">✨</span>こんにちはみなさん<span class="sparkle">✨</span></h1>
     <p>🎉 Hello, World! GitHub Pages へようこそ！ 🎉</p>
+    <div id="plate-stage" class="plate-stage" role="img" aria-label="ワンコの絵が描かれた3Dのお皿（ドラッグで回せます）"></div>
   </main>
 </body>
 </html>

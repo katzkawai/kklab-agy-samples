@@ -119,6 +119,22 @@ p {
   text-shadow: 0 0 10px #ff006e, 0 0 20px #8338ec;
 }
 
+/* three.js の3Dお皿 */
+.plate-stage {
+  width: 100%;
+  height: 240px;
+  margin-top: 1rem;
+  cursor: grab;
+}
+
+.plate-stage:active {
+  cursor: grabbing;
+}
+
+.plate-stage canvas {
+  display: block;
+}
+
 .sparkle {
   display: inline-block;
   color: #ffffff;
