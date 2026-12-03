@@ -63,6 +63,7 @@ body {
   width: 100%;
   max-width: 520px;
   padding: 3rem 2rem;
+  container-type: inline-size;
   text-align: center;
   background: rgba(20, 0, 40, 0.55);
   backdrop-filter: blur(8px);
@@ -95,7 +96,9 @@ body {
 }
 
 h1 {
-  font-size: clamp(2.2rem, 7vw, 3.5rem);
+  /* カード幅に合わせて文字サイズを調整し、1行に収める */
+  font-size: clamp(1.1rem, 8.5cqi, 2.6rem);
+  white-space: nowrap;
   font-weight: 900;
   letter-spacing: 0.04em;
   margin-bottom: 0.75rem;
